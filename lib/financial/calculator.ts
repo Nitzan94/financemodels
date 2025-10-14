@@ -95,7 +95,7 @@ export class FinancialCalculator {
   /**
    * Generate complete financial projection
    */
-  static async generateProjection(
+  static generateProjection(
     revenues: Revenue[],
     expenses: Expense[],
     employees: Employee[],
@@ -103,7 +103,7 @@ export class FinancialCalculator {
     scenario: Scenario,
     startDate: Date,
     years: number
-  ): Promise<FinancialProjection> {
+  ): FinancialProjection {
     const yearProjections: YearProjection[] = []
     let cumulativeCashFlow = decimal(0)
 
